@@ -14,7 +14,7 @@ import org.springframework.context.annotation.Configuration;
                 description = "API for PowerUp Pragma Authentication Application",
                 contact = @Contact(
                         name = "Javier Sarmiento",
-                        email = "javiersarmito02@gmail.com",
+                        email = "javiersarmiento02@gmail.com",
                         url = "https://github.com/sarmient02"
                 ),
                 license = @License(
